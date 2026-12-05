@@ -1,0 +1,97 @@
+{
+ "rows": [
+  {
+   "Isin": "FI4000297817",
+   "SecId": "F0000101EM"
+  },
+  {
+   "Isin": "FI0008809934",
+   "SecId": "F0GBR0632S"
+  },
+  {
+   "Isin": "FI4000020664",
+   "SecId": "F00000MBJV"
+  },
+  {
+   "Isin": "FI0008805338",
+   "SecId": "F0GBR04MT5"
+  },
+  {
+   "Isin": "FI0008801253",
+   "SecId": "F0GBR04OKQ"
+  },
+  {
+   "Isin": "FI4000548953",
+   "SecId": "F00001F5DJ"
+  },
+  {
+   "Isin": "FI0008805635",
+   "SecId": "F0GBR04KJI"
+  },
+  {
+   "Isin": "FI0008806419",
+   "SecId": "F0GBR04LIT"
+  },
+  {
+   "Isin": "FI4000171178",
+   "SecId": "F000014STD"
+  },
+  {
+   "Isin": "FI4000400098",
+   "SecId": "F000014OCE"
+  },
+  {
+   "Isin": "FI0008806807",
+   "SecId": "F0GBR04HOD"
+  },
+  {
+   "Isin": "SE0017832439",
+   "SecId": "F00001E0XL"
+  },
+  {
+   "Isin": "FI4000452586",
+   "SecId": "F00001647S"
+  },
+  {
+   "Isin": "FI4000153358",
+   "SecId": "F00000WYJ0"
+  },
+  {
+   "Isin": "FI4000036108",
+   "SecId": "F00000NYFS"
+  },
+  {
+   "Isin": "FI4000120670",
+   "SecId": "F00000WB1Q"
+  },
+  {
+   "Isin": "FI4000410949",
+   "SecId": "F00001590L"
+  },
+  {
+   "Isin": "FI0008809975",
+   "SecId": "F0GBR06345"
+  },
+  {
+   "Isin": "FI0008803879",
+   "SecId": "F0GBR04OGK"
+  },
+  {
+   "Isin": "FI0008807078",
+   "SecId": "F0GBR04FWH"
+  },
+  {
+   "Isin": "FI4000278676",
+   "SecId": "F00000ZPLK"
+  },
+  {
+   "Isin": "FI4000517719",
+   "SecId": "F00001DFCS"
+  },
+  {
+   "Isin": "FI0008811484",
+   "SecId": "F0000001WL"
+  }
+ ],
+ "note": "Screener API 401 Unauthorized 2026-12-05; SecId:t data/raw/2026-10/screener.json:sta, ei feed-metatietoja"
+}

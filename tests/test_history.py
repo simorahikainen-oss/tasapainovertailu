@@ -232,5 +232,37 @@ if _s10['revision'] >= 18:
     _top = {k for k in set(_r017) | set(_s10) if k not in ('funds', 'revisions', 'revision') and _r017.get(k) != _s10.get(k)}
     chk(not _top, f'r018 snapshot-tason muutos: {_top}')
 
+
+# 2026-11 (5.12.2026): kuun lopun tuotot r001, sisältö/kulut/korkomittarit siirretty todellisine päivineen; 2026-10 ennallaan
+_s11 = next((s for s in h['snapshots'] if s['period'] == '2026-11'), None)
+if _s11:
+    chk(_s11['month_end'] == '2026-11-30' and _s11['return_date'] == '2026-11-30' and _s11['returns_status'] == 'published', '2026-11 tuotot julkaistu')
+    _r11 = json.load(open(ROOT / 'revisions/2026-11/r001.json'))
+    chk(_r11['revision'] == 1 and _r11['return_date'] == '2026-11-30', '2026-11 r001 arkistoitu')
+    chk(_s10['revision'] == 18 and json.load(open(ROOT / 'revisions/2026-10/r018.json'))['revision'] == 18, '2026-10 r018 ennallaan')
+    _o = {f['n']: f for f in _s10['funds']}
+    for f in _s11['funds']:
+        r = f.get('returns')
+        if f['n'] == 16:
+            chk(r is None and f.get('returns_missing'), 'n16 sulautunut: ei tuottoa, ei jatkajan liitosta')
+            continue
+        chk(r and r['as_of'] == '2026-11-30' and r['method'] == 'month_end_cumulative', f'2026-11 n{f["n"]} kuun lopun tuotto')
+        chk(f.get('costs') == _o[f['n']].get('costs'), f'2026-11 n{f["n"]} kulut/koko siirretty r018:sta (screener 401)')
+        for z in f.get('flags', []):
+            chk(z['type'] == 'allocation_stale' or z.get('carried_from_period') == '2026-10', f'2026-11 n{f["n"]} lippu {z["type"]} siirretty merkinnällä')
+        bm = f.get('bond_metrics')
+        if bm and bm.get('carried_from_period'):
+            chk(bm == dict(_o[f['n']]['bond_metrics'], carried_from_period='2026-10'), f'2026-11 n{f["n"]} korkomittarit siirretty muuttumattomina')
+        ch = f.get('allocation_change_vs_prev')
+        if (f.get('allocation_primary') or {}).get('carried_from_period'):
+            chk(ch is None, f'2026-11 n{f["n"]} siirretty sisältö: ei uutta deltaa')
+        elif ch:
+            md = ch['market_drift']
+            chk(md['drift_window'] == {'from': '2026-10-31', 'to': '2026-11-30'} and md['etf_returns']['equity']['months'] == ['2026-11'], f'2026-11 n{f["n"]} drift-ikkuna 1 kk')
+    chk(next(f for f in _s11['funds'] if f['n'] == 5)['costs']['ongoing_cost_pct'] == 1.91, '2026-11 UB Smart I 1,91 (UB KID)')
+    _b = _s11['benchmark']
+    chk(_b['VAGF_bond_metrics']['effective_duration_years']['value'] == 5.99 and _b['VAGF_bond_metrics'].get('carried_from_period') == '2026-10', '2026-11 VAGF_bond_metrics siirretty')
+    chk(_b['etf_50_50_rebalanced']['y1'] == benchmark.horizons('2026-11')['etf_50_50_rebalanced']['y1'], '2026-11 50/50 kk-rebalansointi')
+
 print('\n'.join(err) or f'OK: {len(periods)} kautta {periods}')
 sys.exit(1 if err else 0)

@@ -75,6 +75,11 @@ def returns_stage(period):
     for k in ('SPYI', 'VAGF'):
         m = copy.deepcopy(pb.get(f'{k}_meta') or {})
         b[f'{k}_meta'] = m
+    for k in ('VAGF_bond_metrics', 'SPYI_bond_metrics'):
+        if pb.get(k) and not (snap.get('benchmark') or {}).get(k):
+            b[k] = copy.deepcopy(pb[k]); b[k].setdefault('carried_from_period', prevs[-1]['period'])
+        elif (snap.get('benchmark') or {}).get(k):
+            b[k] = snap['benchmark'][k]
     snap['benchmark'] = b
     snap['return_date'] = me; snap['month_end'] = me
     snap['returns_status'] = 'published'; snap['returns_published_at'] = now()
@@ -98,12 +103,21 @@ def returns_stage(period):
             f['text_from_period'] = prev_snap['period'] if prev_snap else None
             f['allocation_change_vs_prev'] = None
             if p.get('costs'): f['costs'] = copy.deepcopy(p['costs'])
+            if p.get('bond_metrics'):  # 2026-11: korkomittarit siirretään todellisine päivineen, kuten allokaatio
+                f['bond_metrics'] = copy.deepcopy(p['bond_metrics']); f['bond_metrics'].setdefault('carried_from_period', prev_snap['period'])
+            # lähdepoikkeamaliput seuraavat siirrettyä sisältöä; feed_divergence vain jos tämän kuun feediä ei saatu
+            keep = ('source_anomaly',) + (() if x.get('feed') else ('feed_divergence',))
+            f['flags'] = [dict(z, carried_from_period=z.get('carried_from_period') or prev_snap['period']) for z in p.get('flags', []) if z.get('type') in keep]
         fd = x.get('feed') or {}
         if fd:
             c = f.setdefault('costs', {})
             for src, dst in (('OngoingCharge', 'ongoing_cost_pct'), ('FundTNAV', 'fund_size'), ('FundTNAVDate', 'fund_size_as_of'), ('CategoryName', 'category_fi')):
-                if fd.get(src) is not None: c[dst] = fd[src]
-            c['source'] = 'Morningstar (lt.morningstar.com screener API: OngoingCharge, FundTNAV, FundTNAVDate)'
+                if fd.get(src) is None: continue
+                if dst == 'ongoing_cost_pct' and c.get(dst) is not None and c.get('source') in ('Morningstar', 'UB KID'):
+                    c['ongoing_cost_feed_pct'] = fd[src]; continue  # r017/r018: kulu quote-sivulta / KID:stä, screener ei korvaa
+                c[dst] = fd[src]
+            if c.get('source') not in ('Morningstar', 'UB KID'):
+                c['source'] = 'Morningstar (lt.morningstar.com screener API: OngoingCharge, FundTNAV, FundTNAVDate)'
             c['fetched_at'] = st['fetched_at'][:10]
             if fd.get('AssetAllocEquity') is not None:
                 f['allocation_morningstar_feed'] = {'equity_net_pct': fd['AssetAllocEquity'], 'portfolio_date': fd.get('PortfolioDate'),
@@ -120,7 +134,7 @@ def returns_stage(period):
             f['returns_missing'] = mf.get('merger_note') or 'Kuun lopun tuottoa ei saatu Morningstar-feedistä.'
             flags.append({'n': n, 'flag': 'returns_missing'})
         fa, a = f.get('allocation_morningstar_feed'), f.get('allocation_primary') or {}
-        f['flags'] = [z for z in f.get('flags', []) if z.get('type') not in ('allocation_stale', 'feed_divergence')]
+        f['flags'] = [z for z in f.get('flags', []) if z.get('type') != 'allocation_stale' and (z.get('type') != 'feed_divergence' or (not fd and z.get('carried_from_period')))]
         if a.get('as_of') != me:
             f['flags'].append({'type': 'allocation_stale', 'note': f"Sisältö {a.get('as_of')} (ei {me})"})
         if fa and a.get('equity_pct') is not None and fa.get('portfolio_date') and fa['portfolio_date'] > (a.get('as_of') or '') \
@@ -260,7 +274,7 @@ def validate_bond_metrics(b, month_end, n):
     return b
 
 
-COST_KEYS = ('ongoing_cost_pct', 'fund_size', 'fund_size_currency', 'fund_size_as_of', 'fund_size_type',
+COST_KEYS = ('ongoing_cost_pct', 'ongoing_cost_feed_pct', 'fund_size', 'fund_size_currency', 'fund_size_as_of', 'fund_size_type',
              'category', 'category_fi', 'source', 'source_url', 'note', 'fetched_at')
 
 def apply_costs(f, patch, n):

@@ -90,3 +90,10 @@ Painomuutoksen markkinavaikutus (passiivinen ajelehtiminen), `scripts/market_dri
 - `status`: `computed` | `unavailable` (+ `reason`; arvot null). Tyhjä, jos ETF-kuukausituotto puuttuu ikkunalle, korko-ETF:n tuotto on proxy tai lähtöpaino puuttuu. Ei arvioituja tuottoja. Lähtöpäivän ei tarvitse olla kuun loppu.
 - UI: muutossolun alle pienellä ja haalealla "markkina ±x,xx"; menetelmä, ETF-tuotot, ikkuna, lähtöpäivä ja aktiivinen/muu tooltipissä (tyhjä residuaali: ei vertailukelpoinen). Excel: "Osake Δ markkina (%-yks.)", "Osake Δ aktiivinen/muu (%-yks.)", "Korko Δ markkina (%-yks.)", "Korko Δ aktiivinen/muu (%-yks.)", "Markkinavaikutuksen perusteet".
 - r014 (15.11.2026): aktiivinen/muu lasketaan vain, kun toteutunut muutos on 1 kk JA päättyy snapshotin kuun loppuun (`cur_as_of == month_end`), jolloin se osuu samaan ikkunaan kuin markkinavaikutus; muuten null + `residual_blank_reason` (esim. 31.8.→30.9. muutos lokakuun snapshotissa).
+
+## Siirretty sisältö uudessa kuussa (2026-11 r001:stä, 5.12.2026)
+`stage_snapshot.py returns` siirtää uuteen kuukauteen edellisen snapshotin `allocation_primary` (+ `carried_from_period`), `costs`,
+`bond_metrics` (+ `carried_from_period`, mittareiden omat `as_of`-päivät ennallaan) ja `benchmark.VAGF_bond_metrics`/`SPYI_bond_metrics`
+(+ `carried_from_period`). Siirretylle sisällölle ei lasketa uutta `allocation_change_vs_prev`-deltaa. Liput `source_anomaly` siirtyvät
+(`carried_from_period`); `feed_divergence` vain jos kuun screener-feediä ei saatu. Screener-feedin `OngoingCharge` ei korvaa
+quote-sivun (`source: Morningstar`) tai KID:n (`UB KID`) kulua (tallennetaan `ongoing_cost_feed_pct`). 2026-11: screener API 401, kulut ja koot = 2026-10 r018.
