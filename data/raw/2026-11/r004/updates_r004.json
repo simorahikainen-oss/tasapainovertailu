@@ -1,0 +1,111 @@
+[
+ {
+  "n": 2,
+  "as_of": "2026-10-31",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P0001J8KP/portfolio",
+  "morningstar_raw": {
+   "stocks": 50.84,
+   "bonds": 55.08,
+   "cash": -6.06,
+   "other": 0.14
+  },
+  "long": {
+   "equity": 59.04,
+   "fixed_income": 58.23,
+   "cash": 38.7,
+   "other": 0.95
+  },
+  "note": "LÄHDEMUUTOS 15.12.2026 (käyttäjän päätös): Nordean factsheetin (30.10.2026, futuurioikaistu) sijasta Morningstarin allokaatiodata (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-10-31; luettu 15.12.2026); ei futuurioikaistuja lukuja. Negatiivinen kassa normalisoitu long-only-säännöllä (suhteutus positiivisten summaan); raw_net/raw_long säilytetty. Muutos edelliseen ei ole tavallinen kuukausidelta vaan lähde-/menetelmämuutos."
+ },
+ {
+  "n": 3,
+  "as_of": "2026-10-31",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00000HMG/portfolio",
+  "morningstar_raw": {
+   "stocks": 50.51,
+   "bonds": 62.3,
+   "cash": -12.48,
+   "other": -0.32
+  },
+  "long": {
+   "equity": 58.46,
+   "fixed_income": 72.56,
+   "cash": 36.53,
+   "other": 0.74
+  },
+  "note": "LÄHDEMUUTOS 15.12.2026 (käyttäjän päätös): Nordean factsheetin (30.10.2026, futuurioikaistu) sijasta Morningstarin allokaatiodata (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-10-31; luettu 15.12.2026); ei futuurioikaistuja lukuja. Negatiivinen kassa normalisoitu long-only-säännöllä (suhteutus positiivisten summaan); raw_net/raw_long säilytetty. Muutos edelliseen ei ole tavallinen kuukausidelta vaan lähde-/menetelmämuutos."
+ },
+ {
+  "n": 4,
+  "as_of": "2026-10-31",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00000L6Z/portfolio",
+  "morningstar_raw": {
+   "stocks": 50.84,
+   "bonds": 55.08,
+   "cash": -6.06,
+   "other": 0.14
+  },
+  "long": {
+   "equity": 59.04,
+   "fixed_income": 58.23,
+   "cash": 38.7,
+   "other": 0.95
+  },
+  "note": "LÄHDEMUUTOS 15.12.2026 (käyttäjän päätös): Nordean factsheetin (30.10.2026, futuurioikaistu) sijasta Morningstarin allokaatiodata (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-10-31; luettu 15.12.2026); ei futuurioikaistuja lukuja. Negatiivinen kassa normalisoitu long-only-säännöllä (suhteutus positiivisten summaan); raw_net/raw_long säilytetty. Muutos edelliseen ei ole tavallinen kuukausidelta vaan lähde-/menetelmämuutos."
+ },
+ {
+  "n": 17,
+  "as_of": "2026-10-31",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P0001J285/portfolio",
+  "morningstar_raw": {
+   "stocks": 49.43,
+   "bonds": 55.4,
+   "cash": -5.54,
+   "other": 0.7
+  },
+  "long": {
+   "equity": 49.47,
+   "fixed_income": 59.73,
+   "cash": 4.32,
+   "other": 1.05
+  },
+  "note": "LÄHDEMUUTOS 15.12.2026 (käyttäjän päätös): Nordean factsheetin (30.10.2026, futuurioikaistu) sijasta Morningstarin allokaatiodata (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-10-31; luettu 15.12.2026); ei futuurioikaistuja lukuja. Negatiivinen kassa normalisoitu long-only-säännöllä (suhteutus positiivisten summaan); raw_net/raw_long säilytetty. Muutos edelliseen ei ole tavallinen kuukausidelta vaan lähde-/menetelmämuutos."
+ },
+ {
+  "n": 10,
+  "as_of": "2026-11-30",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00001CPE/portfolio",
+  "morningstar_raw": {
+   "stocks": 44.74,
+   "bonds": 37.34,
+   "cash": 17.93,
+   "other": 0.0
+  },
+  "long": {
+   "equity": 44.74,
+   "fixed_income": 37.34,
+   "cash": 17.93,
+   "other": 0.0
+  },
+  "note": "Morningstar (lt.morningstar.com security_details, portfolio-päivä 2026-11-30; luettu 15.12.2026). Uudempi kuin aiempi 2026-10-31; sama lähde, pelkkä päivämääräpäivitys."
+ },
+ {
+  "n": 7,
+  "allocation_primary": {
+   "equity_pct": 57.8,
+   "fixed_income_pct": 31.9,
+   "other_pct": 10.3,
+   "as_of": "2026-11-30",
+   "source": "kuukausikatsaus (factsheet)",
+   "source_url": "https://www.op-mediapankki.fi/l/MQv-G62wv8MN",
+   "raw_company": {
+    "osakesijoitukset": 57.8,
+    "korkosijoitukset": 31.9,
+    "vaihtoehtoiset": 8.0,
+    "muut": 0.0,
+    "kateinen": 2.2
+   },
+   "note": "OP-Private Strategia 50 -kuukausikatsaus 30.11.2026 (virallinen): osakkeet 57,8 %, korot 31,9 %, vaihtoehtoiset 8,0 %, käteinen 2,2 %, muut 0,0 % (muu = 10,3). Varmentaa Morningstarin >10 %-yks. muutoksen suunnan (Morningstar 30.11.: osake 52,07 / korko 25,18); lähde vaihtui Morningstarista yhtiön raporttiin, ei puhdas kuukausimuutos. Aiempi pito (31.10.: 65,89/9,78) päättyy virallisen lähteen löytyessä 15.12.2026."
+  }
+ }
+]

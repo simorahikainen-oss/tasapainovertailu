@@ -1,0 +1,508 @@
+{
+ "1": {
+  "secid": "F0GBR04KJI",
+  "isin": "FI0008805635",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 57.20602,
+   "bonds": 35.32609,
+   "preferred": 0.10164,
+   "convertible": 6.59345,
+   "cash": 0.69644,
+   "other": 0.07638
+  },
+  "long": {
+   "stocks": 57.23393,
+   "bonds": 36.61049,
+   "preferred": 0.10352,
+   "convertible": 6.59345,
+   "cash": 15.76348,
+   "other": 0.07944
+  },
+  "oc": "0.99"
+ },
+ "2": {
+  "secid": "F000014STD",
+  "isin": "FI4000171178",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 50.83628,
+   "bonds": 55.0772,
+   "preferred": 0.05918,
+   "convertible": 0.00757,
+   "cash": -6.05717,
+   "other": 0.07693
+  },
+  "long": {
+   "stocks": 59.04402,
+   "bonds": 58.22937,
+   "preferred": 0.05918,
+   "convertible": 0.00757,
+   "cash": 38.69614,
+   "other": 0.88197
+  },
+  "oc": "0.76"
+ },
+ "3": {
+  "secid": "F0GBR04HOD",
+  "isin": "FI0008806807",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 50.50592,
+   "bonds": 62.3008,
+   "preferred": 0.04852,
+   "convertible": 0.00448,
+   "cash": -12.48353,
+   "other": -0.37619
+  },
+  "long": {
+   "stocks": 58.45588,
+   "bonds": 72.55664,
+   "preferred": 0.04852,
+   "convertible": 0.00448,
+   "cash": 36.52944,
+   "other": 0.68485
+  },
+  "oc": "1.58"
+ },
+ "4": {
+  "secid": "F0GBR04LIT",
+  "isin": "FI0008806419",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 50.83628,
+   "bonds": 55.0772,
+   "preferred": 0.05918,
+   "convertible": 0.00757,
+   "cash": -6.05717,
+   "other": 0.07693
+  },
+  "long": {
+   "stocks": 59.04402,
+   "bonds": 58.22937,
+   "preferred": 0.05918,
+   "convertible": 0.00757,
+   "cash": 38.69614,
+   "other": 0.88197
+  },
+  "oc": "1.41"
+ },
+ "5": {
+  "secid": "F0000001WL",
+  "isin": "FI0008811484",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 41.59148,
+   "bonds": 37.58213,
+   "preferred": 0.00021,
+   "convertible": 0.00026,
+   "cash": -0.8038,
+   "other": 21.62971
+  },
+  "long": {
+   "stocks": 41.59148,
+   "bonds": 37.58213,
+   "preferred": 0.00021,
+   "convertible": 0.00026,
+   "cash": 10.84171,
+   "other": 21.62971
+  },
+  "oc": "1.64"
+ },
+ "6": {
+  "secid": "F00000WYJ0",
+  "isin": "FI4000153358",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 58.58238,
+   "bonds": 32.55804,
+   "preferred": 0.00284,
+   "convertible": 0.0,
+   "cash": 8.76439,
+   "other": 0.09236
+  },
+  "long": {
+   "stocks": 58.58268,
+   "bonds": 32.55804,
+   "preferred": 0.00284,
+   "convertible": 0.0,
+   "cash": 25.21688,
+   "other": 0.09236
+  },
+  "oc": "1.85"
+ },
+ "7": {
+  "secid": "F00000WB1Q",
+  "isin": "FI4000120670",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 52.0748,
+   "bonds": 25.18222,
+   "preferred": 0.00214,
+   "convertible": 0.06368,
+   "cash": 5.04427,
+   "other": 17.63288
+  },
+  "long": {
+   "stocks": 54.37212,
+   "bonds": 31.23215,
+   "preferred": 0.00238,
+   "convertible": 0.06368,
+   "cash": 23.35347,
+   "other": 19.14945
+  },
+  "oc": "1.22"
+ },
+ "8": {
+  "secid": "F00000MBJV",
+  "isin": "FI4000020664",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 63.5243,
+   "bonds": 31.23394,
+   "preferred": 0.08194,
+   "convertible": 0.0,
+   "cash": 4.32941,
+   "other": 0.83041
+  },
+  "long": {
+   "stocks": 63.5243,
+   "bonds": 31.40996,
+   "preferred": 0.08194,
+   "convertible": 0.0,
+   "cash": 8.90284,
+   "other": 0.83045
+  },
+  "oc": "2.21"
+ },
+ "9": {
+  "secid": "F0GBR04FWH",
+  "isin": "FI0008807078",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 45.03063,
+   "bonds": 35.72257,
+   "preferred": 0.0,
+   "convertible": 0.01294,
+   "cash": 7.41527,
+   "other": 11.81858
+  },
+  "long": {
+   "stocks": 45.03505,
+   "bonds": 35.72353,
+   "preferred": 0.0,
+   "convertible": 0.01294,
+   "cash": 7.47948,
+   "other": 11.81858
+  },
+  "oc": "1.16"
+ },
+ "10": {
+  "secid": "F0GBR0632S",
+  "isin": "FI0008809934",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 44.73782,
+   "bonds": 37.33654,
+   "preferred": 0.0,
+   "convertible": 0.0,
+   "cash": 17.92565,
+   "other": 0.0
+  },
+  "long": {
+   "stocks": 44.73782,
+   "bonds": 37.33654,
+   "preferred": 0.0,
+   "convertible": 0.0,
+   "cash": 17.92565,
+   "other": 0.0
+  },
+  "oc": "1.34"
+ },
+ "11": {
+  "secid": "F0GBR04OKQ",
+  "isin": "FI0008801253",
+  "date": "2026-09-30",
+  "net": {
+   "stocks": 56.3526,
+   "bonds": 39.73338,
+   "preferred": 0.00033,
+   "convertible": 0.17564,
+   "cash": 3.73734,
+   "other": 0.00069
+  },
+  "long": {
+   "stocks": 56.35577,
+   "bonds": 39.73489,
+   "preferred": 0.00033,
+   "convertible": 0.17564,
+   "cash": 18.41627,
+   "other": 0.00069
+  },
+  "oc": "1.89"
+ },
+ "12": {
+  "secid": "F0GBR04MT5",
+  "isin": "FI0008805338",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 49.944,
+   "bonds": 43.99702,
+   "preferred": 0.10133,
+   "convertible": 0.01838,
+   "cash": 5.51482,
+   "other": 0.42446
+  },
+  "long": {
+   "stocks": 50.40105,
+   "bonds": 45.2097,
+   "preferred": 0.10133,
+   "convertible": 0.01838,
+   "cash": 15.0233,
+   "other": 0.42623
+  },
+  "oc": "1.4"
+ },
+ "13": {
+  "secid": "F0GBR04OGK",
+  "isin": "FI0008803879",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 55.88696,
+   "bonds": 40.69844,
+   "preferred": 0.00131,
+   "convertible": 0.04477,
+   "cash": 3.31343,
+   "other": 0.05509
+  },
+  "long": {
+   "stocks": 55.88696,
+   "bonds": 40.69964,
+   "preferred": 0.00131,
+   "convertible": 0.04477,
+   "cash": 6.78353,
+   "other": 0.05509
+  },
+  "oc": "0.99"
+ },
+ "14": {
+  "secid": "F00000NYFS",
+  "isin": "FI4000036108",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 51.07287,
+   "bonds": 32.96483,
+   "preferred": 0.00282,
+   "convertible": 0.07942,
+   "cash": 2.87475,
+   "other": 13.0053
+  },
+  "long": {
+   "stocks": 52.46228,
+   "bonds": 40.20357,
+   "preferred": 0.00307,
+   "convertible": 0.07942,
+   "cash": 21.95112,
+   "other": 13.42826
+  },
+  "oc": "1.4"
+ },
+ "15": {
+  "secid": "F0GBR06345",
+  "isin": "FI0008809975",
+  "date": "2026-09-30",
+  "net": {
+   "stocks": 53.14717,
+   "bonds": 37.71621,
+   "preferred": 0.00106,
+   "convertible": 0.01282,
+   "cash": 5.47613,
+   "other": 3.64661
+  },
+  "long": {
+   "stocks": 53.14717,
+   "bonds": 37.73406,
+   "preferred": 0.00106,
+   "convertible": 0.01282,
+   "cash": 5.57705,
+   "other": 3.64661
+  },
+  "oc": "1.96"
+ },
+ "17": {
+  "secid": "F000014OCE",
+  "isin": "FI4000400098",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 49.43385,
+   "bonds": 55.40178,
+   "preferred": 0.07381,
+   "convertible": 0.02656,
+   "cash": -5.5393,
+   "other": 0.6033
+  },
+  "long": {
+   "stocks": 49.46957,
+   "bonds": 59.72574,
+   "preferred": 0.07381,
+   "convertible": 0.02656,
+   "cash": 4.31525,
+   "other": 0.94579
+  },
+  "oc": "1.57"
+ },
+ "18": {
+  "secid": "F00001F5DJ",
+  "isin": "FI4000548953",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 54.18653,
+   "bonds": 41.99848,
+   "preferred": 0.00211,
+   "convertible": 0.00606,
+   "cash": 2.99303,
+   "other": 0.81381
+  },
+  "long": {
+   "stocks": 54.18653,
+   "bonds": 42.02343,
+   "preferred": 0.00211,
+   "convertible": 0.00606,
+   "cash": 3.23088,
+   "other": 0.81381
+  },
+  "oc": null
+ },
+ "19": {
+  "secid": "F00001647S",
+  "isin": "FI4000452586",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 56.94126,
+   "bonds": 28.50803,
+   "preferred": 0.00638,
+   "convertible": 0.00659,
+   "cash": 4.50232,
+   "other": 10.03543
+  },
+  "long": {
+   "stocks": 56.94126,
+   "bonds": 28.50803,
+   "preferred": 0.00638,
+   "convertible": 0.00659,
+   "cash": 21.11026,
+   "other": 10.03543
+  },
+  "oc": "1.32"
+ },
+ "20": {
+  "secid": "F00001E0XL",
+  "isin": "SE0017832439",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 60.64584,
+   "bonds": 42.69831,
+   "preferred": 0.02055,
+   "convertible": 0.00974,
+   "cash": -3.38334,
+   "other": 0.00889
+  },
+  "long": {
+   "stocks": 60.64584,
+   "bonds": 42.7568,
+   "preferred": 0.02055,
+   "convertible": 0.00974,
+   "cash": 13.52652,
+   "other": 0.00889
+  },
+  "oc": "0.49"
+ },
+ "21": {
+  "secid": "F00000ZPLK",
+  "isin": "FI4000278676",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 38.86768,
+   "bonds": 29.18979,
+   "preferred": 0.00974,
+   "convertible": 0.53681,
+   "cash": 10.88596,
+   "other": 20.51002
+  },
+  "long": {
+   "stocks": 44.20513,
+   "bonds": 34.80337,
+   "preferred": 0.0098,
+   "convertible": 0.53681,
+   "cash": 18.19782,
+   "other": 21.09172
+  },
+  "oc": "1.11"
+ },
+ "22": {
+  "secid": "F0000101EM",
+  "isin": "FI4000297817",
+  "date": "2026-10-31",
+  "net": {
+   "stocks": 51.34382,
+   "bonds": 41.86475,
+   "preferred": 0.04302,
+   "convertible": 0.13092,
+   "cash": 6.61574,
+   "other": 0.00175
+  },
+  "long": {
+   "stocks": 51.34382,
+   "bonds": 41.95196,
+   "preferred": 0.04302,
+   "convertible": 0.13092,
+   "cash": 13.66184,
+   "other": 0.0019
+  },
+  "oc": "1.15"
+ },
+ "23": {
+  "secid": "F00001DFCS",
+  "isin": "FI4000517719",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 38.86768,
+   "bonds": 29.18979,
+   "preferred": 0.00974,
+   "convertible": 0.53681,
+   "cash": 10.88596,
+   "other": 20.51002
+  },
+  "long": {
+   "stocks": 44.20513,
+   "bonds": 34.80337,
+   "preferred": 0.0098,
+   "convertible": 0.53681,
+   "cash": 18.19782,
+   "other": 21.09172
+  },
+  "oc": "1.11"
+ },
+ "24": {
+  "secid": "F00001590L",
+  "isin": "FI4000410949",
+  "date": "2026-11-30",
+  "net": {
+   "stocks": 70.83381,
+   "bonds": 27.3561,
+   "preferred": 0.0,
+   "convertible": 0.00512,
+   "cash": 1.79964,
+   "other": 0.00533
+  },
+  "long": {
+   "stocks": 70.83381,
+   "bonds": 27.35716,
+   "preferred": 0.0,
+   "convertible": 0.00512,
+   "cash": 1.99401,
+   "other": 0.00533
+  },
+  "oc": "0.89"
+ }
+}
