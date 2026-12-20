@@ -21123,35 +21123,34 @@
      "n": 9,
      "isin": "FI0008807078",
      "allocation_primary": {
-      "equity_pct": 55.2,
-      "fixed_income_pct": 35.64,
-      "other_pct": 9.16,
-      "as_of": "2026-10-31",
+      "equity_pct": 56.04,
+      "fixed_income_pct": 35.43,
+      "other_pct": 8.53,
+      "as_of": "2026-11-30",
       "source": "morningstar",
       "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00000FXI/portfolio",
       "raw_net": {
-       "equity": 55.2,
-       "fixed_income": 35.64,
-       "cash": 5.48,
-       "other": 3.66,
-       "preferred": 0.0,
-       "convertible": 0.01
+       "equity": 56.04,
+       "fixed_income": 35.43,
+       "preferred": 0,
+       "convertible": 0.31,
+       "cash": 4.54,
+       "other": 3.68
       },
       "raw_long": {
-       "equity": 55.2,
-       "fixed_income": 35.66,
-       "preferred": 0.0,
-       "convertible": 0.01,
-       "cash": 5.58,
-       "other": 3.66
+       "equity": 56.04,
+       "fixed_income": 35.43,
+       "preferred": 0,
+       "convertible": 0.31,
+       "cash": 7.52,
+       "other": 3.68
       },
-      "note": "Morningstar Economic Exposure, salkku 31.10.2026 (holdings/FI-analyysi as of 31.10.2026).",
-      "carried_from_period": "2026-10"
+      "note": "Morningstar (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-11-30; luettu 20.12.2026). Morningstar korjasi 30.11.-lukunsa (45,03/35,72 → 56,04/35,43); käyttäjä hyväksyi niiden käyttöönoton 20.12.2026. Kassa positiivinen, ei normalisointia."
      },
      "allocation": {
-      "equity_pct": 55.2,
-      "fixed_income_pct": 35.64,
-      "as_of": "2026-10-31",
+      "equity_pct": 56.04,
+      "fixed_income_pct": 35.43,
+      "as_of": "2026-11-30",
       "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00000FXI/portfolio"
      },
      "features": "Korkopuolella HY- ja EM-painotus sekä IG; kassa (rahastoyhtiön raportti)",
@@ -21164,7 +21163,75 @@
       "as_of": "2026-09-30"
      },
      "text_from_period": "2026-10",
-     "allocation_change_vs_prev": null,
+     "allocation_change_vs_prev": {
+      "equity_pp": 0.84,
+      "fixed_income_pp": -0.21,
+      "prev_as_of": "2026-10-31",
+      "cur_as_of": "2026-11-30",
+      "prev_period": "2026-10",
+      "prev_source": "morningstar",
+      "cur_source": "morningstar",
+      "interval_note": "Muutos aikavälillä 2026-10-31 – 2026-11-30",
+      "market_drift": {
+       "method": "Passiivinen ajelehtiminen yhdeltä kalenterikuukaudelta (edellinen kuun loppu → snapshotin kuun loppu), samoilla SPYI- (osake) ja VAGF- (korko) EUR-tuotoilla kaikille rahastoille. Lähtöpainoina edellisen kuun lopun osake-, korko- ja muu-painot, tai jos niitä ei ole, viimeisimmät tunnetut aiemmat painot (base_date; muu tuotto 0 %). Markkinavaikutus = ajelehtinut paino - lähtöpaino. Aktiivinen/muu = toteutunut muutos - markkinavaikutus vain, kun toteutunut muutos on yhden kuukauden mittainen; muuten tyhjä (change_period_months), koska jaksot eivät ole vertailukelpoisia (sis. kaupat, lähde-/pyöristyserot, rahaston omien sijoitusten ero ETF:istä).",
+       "formula": "w_e(1+r_e) / (w_e(1+r_e) + w_b(1+r_b) + w_o); w_o = 100 - w_e - w_b, r_o = 0",
+       "base_date": "2026-10-31",
+       "drift_window": {
+        "from": "2026-10-31",
+        "to": "2026-11-30"
+       },
+       "change_period_months": 1,
+       "prev_weights": {
+        "equity_pct": 55.2,
+        "fixed_income_pct": 35.64,
+        "other_pct_assumed": 9.16,
+        "as_of": "2026-10-31",
+        "source": "morningstar",
+        "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00000FXI/portfolio"
+       },
+       "status": "computed",
+       "equity_pp": -0.25,
+       "fixed_income_pp": 0.23,
+       "residual_equity_pp": 1.09,
+       "residual_fixed_income_pp": -0.44,
+       "etf_returns": {
+        "equity": {
+         "etf": "SPYI",
+         "isin": "IE00B3YLTY66",
+         "ticker": "SPYI.DE",
+         "currency": "EUR",
+         "return_pct": -0.6534,
+         "from_close": "2026-10-30",
+         "to_close": "2026-11-30",
+         "months": [
+          "2026-11"
+         ],
+         "monthly_returns": {
+          "2026-11": -0.006534
+         },
+         "source": "data/benchmark_monthly.csv: Xetra-päätöskurssien kuukausituotot (Yahoo Finance SPYI.DE / VAGF.DE, EUR); tarkistettu 10.11.2026 Yahoo päivädataa vasten, ei osinkoja (kertyvät osuuslajit)"
+        },
+        "bond": {
+         "etf": "VAGF",
+         "isin": "IE00BG47KH54",
+         "ticker": "VAGF.DE",
+         "currency": "EUR",
+         "return_pct": 0.4456,
+         "from_close": "2026-10-30",
+         "to_close": "2026-11-30",
+         "months": [
+          "2026-11"
+         ],
+         "monthly_returns": {
+          "2026-11": 0.004456
+         },
+         "source": "data/benchmark_monthly.csv: Xetra-päätöskurssien kuukausituotot (Yahoo Finance SPYI.DE / VAGF.DE, EUR); tarkistettu 10.11.2026 Yahoo päivädataa vasten, ei osinkoja (kertyvät osuuslajit)"
+        }
+       },
+       "drifted_equity_pct": 54.95,
+       "drifted_fixed_income_pct": 35.87
+      }
+     },
      "costs": {
       "ongoing_cost_pct": 1.38,
       "fund_size": 897699771,
@@ -21603,12 +21670,7 @@
       },
       "carried_from_period": "2026-10"
      },
-     "flags": [
-      {
-       "type": "allocation_stale",
-       "note": "Sisältö 2026-10-31 (ei 2026-11-30)"
-      }
-     ],
+     "flags": [],
      "returns": {
       "ytd": 5.27,
       "y1": 5.34,
@@ -30126,13 +30188,13 @@
    "content_coverage": {
     "funds_total": 24,
     "eligible": 23,
-    "current_month_end": 10,
+    "current_month_end": 11,
     "as_of_min": "2026-09-30",
     "as_of_max": "2026-11-30",
     "by_as_of": {
      "2026-09-30": 2,
-     "2026-10-31": 11,
-     "2026-11-30": 10
+     "2026-10-31": 10,
+     "2026-11-30": 11
     }
    },
    "content_status": "partial",
@@ -30166,9 +30228,15 @@
      "saved_at": "2026-12-20T08:49:16+02:00",
      "path": "revisions/2026-11/r005.json",
      "summary": "Sisältö päivitetty rahastoille [5, 6, 19, 24]; kuun lopulta 10/23"
+    },
+    {
+     "revision": 6,
+     "saved_at": "2026-12-20T17:21:56+02:00",
+     "path": "revisions/2026-11/r006.json",
+     "summary": "Sisältö päivitetty rahastoille [9]; kuun lopulta 11/23"
     }
    ],
-   "revision": 5
+   "revision": 6
   }
  ],
  "etfs": [
