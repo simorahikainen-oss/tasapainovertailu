@@ -1,0 +1,46 @@
+[
+ {
+  "n": 21,
+  "as_of": "2026-11-30",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P0001C2KJ/portfolio",
+  "morningstar_raw": {
+   "stocks": 55.91,
+   "bonds": 29.23,
+   "preferred": 0.02,
+   "convertible": 0.92,
+   "cash": 7.89,
+   "other": 6.03
+  },
+  "long": {
+   "equity": 58.48,
+   "fixed_income": 29.71,
+   "preferred": 0.02,
+   "convertible": 0.92,
+   "cash": 15.78,
+   "other": 6.05
+  },
+  "note": "Morningstar (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-11-30; luettu 28.12.2026). Morningstar korjasi 30.11.-lukunsa (38,87/29,19 → 55,91/29,23); käyttäjä hyväksyi niiden käyttöönoton 28.12.2026. Kassa positiivinen, ei normalisointia."
+ },
+ {
+  "n": 23,
+  "as_of": "2026-11-30",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P0001OECG/portfolio",
+  "morningstar_raw": {
+   "stocks": 55.91,
+   "bonds": 29.23,
+   "preferred": 0.02,
+   "convertible": 0.92,
+   "cash": 7.89,
+   "other": 6.03
+  },
+  "long": {
+   "equity": 58.48,
+   "fixed_income": 29.71,
+   "preferred": 0.02,
+   "convertible": 0.92,
+   "cash": 15.78,
+   "other": 6.05
+  },
+  "note": "Morningstar (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-11-30; luettu 28.12.2026). Morningstar korjasi 30.11.-lukunsa (38,87/29,19 → 55,91/29,23); käyttäjä hyväksyi niiden käyttöönoton 28.12.2026. Kassa positiivinen, ei normalisointia. Sama salkku kuin Säästöpankki Tasapainoinen B (n21); osuussarjat lasketaan erikseen (24 riviä)."
+ }
+]
