@@ -1,0 +1,38 @@
+[
+ {
+  "n": 14,
+  "allocation_primary": {
+   "equity_pct": 57.7,
+   "fixed_income_pct": 42.2,
+   "other_pct": 0.0,
+   "as_of": "2026-11-30",
+   "source": "kuukausikatsaus",
+   "source_url": "https://tuoteasiakirjat.op.fi/pds?link=ecb_51c4501e8d35e3f67fcadbd14004453c3bd74df274324ff94d23a5d9b6ad68de748b3017a3875269d460d8a9087930fe876a49a4_iv_eb4c2e35a6d66b820eedc8eb",
+   "raw_company": {
+    "osakesijoitukset": 57.7,
+    "korkosijoitukset": 42.2,
+    "kiinteistösijoitukset": 0.0,
+    "muut": 0.0,
+    "käteinen": 0.0
+   },
+   "note": "OP:n kuukausikatsaus 30.11.2026 (s. 1, Omaisuuslajit): Osakesijoitukset 57,7 %, Korkosijoitukset 42,2 %, Kiinteistösijoitukset 0,0 %, Muut 0,0 %, Käteinen 0,0 %. Lainat-kohdalle ei arvoa. Raportoidut painot summautuvat 99,9 %:iin; ei normalisoitu. Sama lähde kuin edellisessä havainnossa. Morningstar 31.10.2026: osake 51,07 %, korko 32,96 %; vanhempi, ei käytetty. Luettu 29.12.2026."
+  }
+ },
+ {
+  "n": 22,
+  "allocation_primary": {
+   "equity_pct": 54.0,
+   "fixed_income_pct": 43.1,
+   "other_pct": 2.9,
+   "as_of": "2026-11-30",
+   "source": "kuukausikatsaus",
+   "source_url": "https://misc.aktia.fi/data-service/documents/investment/Rahastot/Kuukausiraportit/Kuukausiraportti_Aktia_VH50.pdf",
+   "raw_company": {
+    "osakesijoitukset": 54.0,
+    "korkosijoitukset": 43.1,
+    "käteinen": 2.9
+   },
+   "note": "Aktian kuukausiraportti 30.11.2026 (s. 3–4 omaisuusluokat): osakesijoitukset 54,0 %, korkosijoitukset 43,1 %, käteinen 2,9 % (raportin mukaan tiedot hakemispäivän tilanteesta, raportin päiväys 30.11.2026). Sama lähde kuin edellisessä havainnossa. Morningstar 31.10.2026: osake 51,34 %, korko 41,86 %; vanhempi, ei käytetty. Luettu 29.12.2026."
+  }
+ }
+]
