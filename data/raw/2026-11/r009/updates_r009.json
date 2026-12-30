@@ -1,0 +1,24 @@
+[
+ {
+  "n": 12,
+  "as_of": "2026-11-30",
+  "source_url": "https://global.morningstar.com/en-nd/investments/funds/0P00000M98/portfolio",
+  "morningstar_raw": {
+   "stocks": 58.09,
+   "bonds": 36.34,
+   "preferred": 0.1,
+   "convertible": 0.07,
+   "cash": 4.98,
+   "other": 0.43
+  },
+  "long": {
+   "equity": 58.49,
+   "fixed_income": 37.49,
+   "preferred": 0.1,
+   "convertible": 0.07,
+   "cash": 10.47,
+   "other": 0.43
+  },
+  "note": "Morningstar (lt.morningstar.com security_details, MorningStarDefault net, portfolio-päivä 2026-11-30; luettu 30.12.2026). Sama lähde kuin edellisessä havainnossa. Kassa positiivinen, ei normalisointia. Danske Investin kuukausikatsauksen omaisuuslajitiedot ovat 30.10.2026:lta, joten uudempi Morningstar-tieto on käytössä."
+ }
+]
